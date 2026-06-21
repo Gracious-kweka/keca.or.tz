@@ -1,0 +1,1952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Kibaha Environmental Conservation Action (KECA) - Conserving the Environment, Building a Sustainable Future in Tanzania's Coast Region.">
+<meta name="keywords" content="KECA, Kibaha, Environmental Conservation, Tanzania, Beekeeping, Bamboo, Youth Empowerment, Tree Planting">
+<meta property="og:title" content="KECA – Kibaha Environmental Conservation Action">
+<meta property="og:description" content="Conserving the Environment, Building a Sustainable Future">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.keca.or.tz">
+<meta name="theme-color" content="#1B4332">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" href="logo.jpg" type="image/jpeg">
+<title>KECA – Kibaha Environmental Conservation Action</title>
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --forest:#1B4332;--forest-light:#2d6a4f;--earth:#8B5E3C;
+    --leaf:#52B788;--gold:#D4A853;--ivory:#F7F4EE;--ink:#1A1A1A;
+    --muted:#5C6B60;--border:#D6E8DC;--white:#FFFFFF;
+    --shadow:0 4px 24px rgba(27,67,50,.12);--radius:10px;
+    --nav-h:70px;--transition:.3s cubic-bezier(.4,0,.2,1);
+    --font-body:'Segoe UI',system-ui,-apple-system,sans-serif;
+    --font-display:Georgia,'Times New Roman',serif;
+  }
+  html{scroll-behavior:smooth;font-size:16px}
+  body{
+    font-family:var(--font-body);background:var(--ivory);
+    color:var(--ink);line-height:1.7;overflow-x:hidden
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+
+  #nav{
+    position:fixed;top:0;left:0;right:0;z-index:1000;
+    height:var(--nav-h);background:var(--forest);
+    display:flex;align-items:center;padding:0 5%;
+    box-shadow:0 2px 20px rgba(0,0,0,.3)
+  }
+  .nav-brand{
+    display:flex;align-items:center;gap:10px;
+    text-decoration:none;flex-shrink:0;cursor:pointer
+  }
+  .nav-logo{height:42px;width:auto;border-radius:6px}
+  .hero-logo{height:90px;width:auto;margin-bottom:14px;border-radius:12px;animation:float 4s ease-in-out infinite}
+  .footer-logo{height:32px;width:auto;vertical-align:middle;margin-right:8px;border-radius:4px}
+  .nav-brand span{
+    font-family:var(--font-display);font-size:1.1rem;
+    font-weight:bold;color:var(--gold);letter-spacing:.5px
+  }
+  .nav-links{
+    display:flex;gap:0;margin-left:auto;list-style:none;
+    flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;
+    -ms-overflow-style:none
+  }
+  .nav-links::-webkit-scrollbar{display:none}
+  .nav-links a{
+    display:block;padding:0 12px;height:var(--nav-h);
+    line-height:var(--nav-h);
+    color:rgba(255,255,255,.8);text-decoration:none;
+    font-size:.8rem;font-weight:500;letter-spacing:.3px;
+    white-space:nowrap;border-bottom:3px solid transparent;
+    transition:color var(--transition),border-color var(--transition)
+  }
+  .nav-links a:hover,.nav-links a.active{color:var(--gold);border-bottom-color:var(--gold)}
+  .nav-links a.active{color:#fff;border-bottom-color:var(--gold)}
+
+  #ham{
+    display:none;background:none;border:none;cursor:pointer;
+    padding:8px;margin-left:auto;z-index:1001
+  }
+  #ham span{
+    display:block;width:24px;height:2.5px;background:var(--white);
+    margin:5px 0;border-radius:2px;
+    transition:transform .3s ease,opacity .3s ease
+  }
+  #ham.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+  #ham.open span:nth-child(2){opacity:0}
+  #ham.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+  .page{
+    display:none;padding-top:var(--nav-h);min-height:100vh;
+    animation:fadeIn .4s ease
+  }
+  .page.active{display:block}
+  @keyframes fadeIn{
+    from{opacity:0;transform:translateY(12px)}
+    to{opacity:1;transform:translateY(0)}
+  }
+  @keyframes float{
+    0%,100%{transform:translateY(0)}
+    50%{transform:translateY(-14px)}
+  }
+
+  .hero{
+    min-height:92vh;
+    background:linear-gradient(135deg,#0d2e1e 0%,#1B4332 40%,#2d6a4f 70%,#52B788 100%);
+    display:flex;flex-direction:column;justify-content:center;
+    align-items:center;text-align:center;
+    padding:60px 6%;position:relative;overflow:hidden
+  }
+  .hero::before{
+    content:'';position:absolute;inset:0;
+    background:
+      radial-gradient(ellipse 600px 400px at 20% 80%,rgba(82,183,136,.08),transparent),
+      radial-gradient(ellipse 500px 350px at 80% 20%,rgba(212,168,83,.06),transparent)
+  }
+  .hero h1{
+    font-family:var(--font-display);
+    font-size:clamp(2rem,5vw,3.8rem);
+    color:var(--white);font-weight:bold;
+    line-height:1.2;margin-bottom:12px;position:relative
+  }
+  .hero h1 span{color:var(--gold)}
+  .hero-tagline{
+    font-size:clamp(1rem,2vw,1.3rem);
+    color:rgba(255,255,255,.75);
+    font-style:italic;margin-bottom:36px;position:relative
+  }
+  .hero-btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;position:relative}
+
+  .btn-primary{
+    background:var(--gold);color:var(--forest);
+    padding:14px 32px;border-radius:50px;
+    font-weight:700;font-size:.95rem;font-family:inherit;
+    text-decoration:none;border:none;cursor:pointer;
+    display:inline-flex;align-items:center;gap:8px;
+    transition:transform var(--transition),box-shadow var(--transition);
+    box-shadow:0 4px 18px rgba(212,168,83,.35)
+  }
+  .btn-primary:hover{transform:translateY(-3px);box-shadow:0 8px 28px rgba(212,168,83,.5)}
+
+  .btn-outline{
+    background:transparent;color:var(--white);
+    padding:14px 32px;border-radius:50px;
+    font-weight:600;font-size:.95rem;font-family:inherit;
+    text-decoration:none;border:2px solid rgba(255,255,255,.4);
+    cursor:pointer;display:inline-flex;align-items:center;gap:8px;
+    transition:border-color var(--transition),background var(--transition),transform var(--transition)
+  }
+  .btn-outline:hover{border-color:var(--white);background:rgba(255,255,255,.08);transform:translateY(-2px)}
+
+  .stats-bar{
+    background:var(--white);
+    display:grid;grid-template-columns:repeat(5,1fr);
+    border-bottom:2px solid var(--border);box-shadow:var(--shadow)
+  }
+  .stat-item{
+    padding:28px 16px;text-align:center;
+    border-right:1px solid var(--border)
+  }
+  .stat-item:last-child{border-right:none}
+  .stat-num{
+    font-family:var(--font-display);
+    font-size:2.2rem;font-weight:bold;color:var(--forest);line-height:1.1
+  }
+  .stat-label{
+    font-size:.75rem;color:var(--muted);
+    text-transform:uppercase;letter-spacing:.8px;margin-top:4px
+  }
+
+  .section{padding:80px 6%}
+  .section-alt{background:var(--white)}
+  .section-dark{background:var(--forest);color:var(--white)}
+  .section-label{
+    display:inline-block;font-size:.72rem;font-weight:700;
+    letter-spacing:2px;text-transform:uppercase;
+    color:var(--leaf);margin-bottom:10px
+  }
+  .section-dark .section-label{color:var(--gold)}
+  .section-title{
+    font-family:var(--font-display);
+    font-size:clamp(1.6rem,3.5vw,2.6rem);
+    font-weight:bold;line-height:1.25;
+    color:var(--forest);margin-bottom:14px
+  }
+  .section-dark .section-title{color:var(--white)}
+  .section-sub{
+    font-size:1.02rem;color:var(--muted);
+    max-width:640px;margin-bottom:44px
+  }
+  .section-dark .section-sub{color:rgba(255,255,255,.7)}
+
+  .page-hero{
+    background:linear-gradient(135deg,#0d2e1e,#1B4332);
+    padding:70px 6% 60px;text-align:center
+  }
+  .page-hero h1{
+    font-family:var(--font-display);
+    font-size:clamp(1.8rem,4vw,3rem);
+    color:var(--white);margin-bottom:12px
+  }
+  .page-hero p{
+    color:rgba(255,255,255,.7);
+    font-size:1.05rem;max-width:650px;margin:0 auto
+  }
+
+  .cards-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:24px
+  }
+  .card{
+    background:var(--white);border-radius:var(--radius);
+    box-shadow:var(--shadow);overflow:hidden;
+    transition:transform var(--transition),box-shadow var(--transition)
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:0 14px 40px rgba(27,67,50,.18)}
+  .card-icon{
+    background:linear-gradient(135deg,var(--forest),#2d6a4f);
+    padding:26px;text-align:center;font-size:2.6rem
+  }
+  .card-image{
+    width:100%;height:180px;overflow:hidden;cursor:pointer;
+    position:relative
+  }
+  .card-image img{
+    width:100%;height:100%;object-fit:cover;
+    transition:transform .4s ease
+  }
+  .card-image:hover img{transform:scale(1.08)}
+  .card-image .img-overlay{
+    position:absolute;inset:0;
+    background:rgba(0,0,0,.25);
+    display:flex;align-items:center;justify-content:center;
+    opacity:0;transition:opacity var(--transition);
+    color:white;font-size:1.2rem
+  }
+  .card-image:hover .img-overlay{opacity:1}
+  #lightbox .lb-content img{
+    max-width:90vw;max-height:80vh;border-radius:8px;
+    box-shadow:0 8px 40px rgba(0,0,0,.5);display:block
+  }
+  .card-body{padding:24px}
+  .card-body h3{
+    font-family:var(--font-display);font-size:1.12rem;
+    color:var(--forest);margin-bottom:10px
+  }
+  .card-body p{font-size:.9rem;color:var(--muted);line-height:1.65}
+
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+  .check-list{list-style:none}
+  .check-list li{
+    display:flex;gap:12px;align-items:flex-start;
+    padding:10px 0;border-bottom:1px solid var(--border);
+    font-size:.95rem
+  }
+  .check-list li::before{
+    content:'\2726';color:var(--leaf);flex-shrink:0;
+    margin-top:2px;font-size:.8rem
+  }
+
+  .tabs{display:flex;gap:0;flex-wrap:wrap;margin-bottom:36px;border-bottom:2px solid var(--border)}
+  .tab-btn{
+    background:none;border:none;cursor:pointer;
+    padding:12px 20px;font-size:.88rem;font-weight:600;font-family:inherit;
+    color:var(--muted);border-bottom:3px solid transparent;
+    margin-bottom:-2px;
+    transition:color var(--transition),border-color var(--transition)
+  }
+  .tab-btn.active,.tab-btn:hover{color:var(--forest);border-bottom-color:var(--leaf)}
+  .tab-content{display:none;animation:fadeIn .3s ease}
+  .tab-content.active{display:block}
+
+  .impact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:24px
+  }
+  .impact-card{
+    background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:var(--radius);padding:32px 20px;text-align:center
+  }
+  .impact-num{
+    font-family:var(--font-display);
+    font-size:2.6rem;font-weight:bold;color:var(--gold);
+    display:block;margin-bottom:6px
+  }
+  .impact-desc{font-size:.88rem;color:rgba(255,255,255,.75)}
+  .impact-card-light{
+    background:var(--white);border-radius:var(--radius);
+    padding:28px;text-align:center;box-shadow:var(--shadow)
+  }
+  .impact-card-light .num{
+    font-family:var(--font-display);
+    font-size:2.4rem;font-weight:bold;color:var(--forest)
+  }
+  .impact-card-light .lbl{
+    color:var(--muted);margin-top:6px;font-size:.92rem
+  }
+
+  .team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px}
+  .team-card{
+    background:var(--white);border-radius:var(--radius);
+    box-shadow:var(--shadow);text-align:center;overflow:hidden;
+    transition:transform var(--transition)
+  }
+  .team-card:hover{transform:translateY(-4px)}
+  .team-avatar{
+    width:100%;height:180px;overflow:hidden;cursor:pointer;
+    position:relative
+  }
+  .team-avatar img{
+    width:100%;height:100%;object-fit:cover;
+    transition:transform .4s ease
+  }
+  .team-avatar:hover img{transform:scale(1.08)}
+  .team-avatar .img-overlay{
+    position:absolute;inset:0;
+    background:rgba(0,0,0,.25);
+    display:flex;align-items:center;justify-content:center;
+    opacity:0;transition:opacity var(--transition);
+    color:white;font-size:1.2rem
+  }
+  .team-avatar:hover .img-overlay{opacity:1}
+  .team-info{padding:18px 16px}
+  .team-info h3{font-size:.98rem;color:var(--forest);font-weight:700;margin-bottom:3px}
+  .team-info span{font-size:.8rem;color:var(--muted)}
+
+  .values-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}
+  .value-card{
+    text-align:center;padding:26px 18px;
+    background:var(--white);border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    border-bottom:3px solid var(--leaf);
+    transition:transform var(--transition)
+  }
+  .value-card:hover{transform:translateY(-3px)}
+  .value-card .vi{font-size:2rem;margin-bottom:10px}
+  .value-card h4{color:var(--forest);font-weight:700;margin-bottom:6px}
+  .value-card p{font-size:.84rem;color:var(--muted)}
+
+  .objectives-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .obj-card{
+    background:var(--white);border-radius:var(--radius);padding:24px;
+    border-top:4px solid var(--leaf);box-shadow:var(--shadow);
+    transition:transform var(--transition)
+  }
+  .obj-card:hover{transform:translateY(-3px)}
+  .obj-card h4{color:var(--forest);font-size:.96rem;margin-bottom:8px}
+  .obj-card p{font-size:.86rem;color:var(--muted)}
+
+  .news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:28px}
+  .news-card{
+    background:var(--white);border-radius:var(--radius);
+    box-shadow:var(--shadow);overflow:hidden;
+    transition:transform var(--transition)
+  }
+  .news-card:hover{transform:translateY(-4px)}
+  .news-img{
+    height:170px;
+    background:linear-gradient(135deg,var(--forest),var(--leaf));
+    display:flex;align-items:center;justify-content:center;
+    font-size:2.8rem;color:rgba(255,255,255,.5)
+  }
+  .news-body{padding:22px}
+  .news-date{
+    font-size:.75rem;color:var(--muted);
+    text-transform:uppercase;letter-spacing:1px;margin-bottom:8px
+  }
+  .news-body h3{
+    font-family:var(--font-display);font-size:1.02rem;
+    color:var(--forest);margin-bottom:10px
+  }
+  .news-body p{font-size:.87rem;color:var(--muted);line-height:1.6}
+
+  .gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(190px,1fr));
+    gap:14px
+  }
+  .gallery-item{
+    border-radius:8px;overflow:hidden;
+    aspect-ratio:1;cursor:pointer;
+    background:linear-gradient(135deg,var(--forest),var(--leaf));
+    display:flex;align-items:center;justify-content:center;
+    font-size:2.5rem;color:rgba(255,255,255,.4);
+    transition:transform var(--transition),filter var(--transition);
+    position:relative
+  }
+  .gallery-item img{
+    width:100%;height:100%;object-fit:cover;
+    position:absolute;inset:0
+  }
+  .gallery-item:hover{transform:scale(1.04);filter:brightness(1.1)}
+  .gallery-label{
+    position:absolute;bottom:0;left:0;right:0;
+    background:rgba(0,0,0,.55);color:var(--white);
+    font-size:.72rem;padding:7px 10px;text-align:center
+  }
+
+  #lightbox{
+    display:none;position:fixed;inset:0;z-index:9999;
+    background:rgba(0,0,0,.88);
+    align-items:center;justify-content:center;
+    cursor:pointer;animation:fadeIn .25s ease
+  }
+  #lightbox.open{display:flex}
+  #lightbox .lb-content{
+    font-size:5rem;text-align:center;padding:40px
+  }
+  #lightbox .lb-label{
+    color:var(--white);font-size:1rem;margin-top:16px
+  }
+  #lightbox .lb-close{
+    position:absolute;top:24px;right:32px;
+    font-size:2.2rem;color:white;cursor:pointer;
+    width:50px;height:50px;display:flex;
+    align-items:center;justify-content:center;
+    background:rgba(255,255,255,.1);border-radius:50%;
+    transition:background var(--transition)
+  }
+  #lightbox .lb-close:hover{background:rgba(255,255,255,.2)}
+
+  .project-card{
+    background:var(--white);border-radius:var(--radius);
+    box-shadow:var(--shadow);overflow:hidden;margin-bottom:18px;
+    display:flex;gap:0;
+    transition:transform var(--transition),box-shadow var(--transition)
+  }
+  .project-card:hover{transform:translateX(4px);box-shadow:0 8px 30px rgba(27,67,50,.15)}
+  .project-stripe{width:6px;background:var(--leaf);flex-shrink:0}
+  .project-card.completed .project-stripe{background:var(--gold)}
+  .project-body{padding:20px 24px;flex:1}
+  .project-body h3{
+    font-family:var(--font-display);font-size:1.05rem;
+    color:var(--forest);margin-bottom:6px
+  }
+  .project-body p{font-size:.88rem;color:var(--muted);margin-bottom:10px;line-height:1.6}
+  .status-badge{
+    display:inline-block;padding:3px 12px;border-radius:50px;
+    font-size:.73rem;font-weight:700
+  }
+  .status-ongoing{background:#e8f5ee;color:#1B4332}
+  .status-completed{background:#fef3dc;color:#7a5200}
+
+  .contact-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:60px}
+  .contact-info-item{display:flex;gap:16px;align-items:flex-start;margin-bottom:24px}
+  .contact-info-item .ci-icon{
+    width:44px;height:44px;border-radius:10px;
+    background:var(--forest);color:var(--gold);
+    display:flex;align-items:center;justify-content:center;
+    font-size:1.1rem;flex-shrink:0
+  }
+  .contact-info-item h4{font-size:.85rem;color:var(--muted);margin-bottom:3px;text-transform:uppercase;letter-spacing:.5px}
+  .contact-info-item p{font-size:.95rem;color:var(--ink);font-weight:500}
+  .social-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .social-btn{
+    display:flex;align-items:center;gap:6px;
+    background:var(--forest);color:var(--white);
+    padding:9px 16px;border-radius:50px;
+    font-size:.82rem;font-weight:600;text-decoration:none;
+    transition:background var(--transition),transform var(--transition)
+  }
+  .social-btn:hover{background:var(--leaf);transform:translateY(-2px)}
+
+  .testimonial-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px}
+  .testimonial{
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+    border-radius:var(--radius);padding:26px 24px
+  }
+  .testimonial p{
+    color:rgba(255,255,255,.82);font-style:italic;
+    margin-bottom:14px;font-size:.93rem;line-height:1.65
+  }
+  .testimonial .author{color:var(--gold);font-weight:700;font-size:.86rem}
+  .testimonial .role{color:rgba(255,255,255,.5);font-size:.8rem}
+
+  .accordion-item{border:1px solid var(--border);border-radius:8px;margin-bottom:10px;overflow:hidden}
+  .accordion-header{
+    width:100%;background:var(--white);border:none;cursor:pointer;
+    padding:16px 20px;display:flex;justify-content:space-between;align-items:center;
+    font-size:.95rem;font-weight:600;font-family:inherit;
+    color:var(--forest);text-align:left;
+    transition:background var(--transition)
+  }
+  .accordion-header:hover{background:#f0f7f3}
+  .accordion-header .arrow{
+    transition:transform var(--transition);font-style:normal;
+    font-size:.8rem;flex-shrink:0;margin-left:12px
+  }
+  .accordion-header.open .arrow{transform:rotate(180deg)}
+  .accordion-body{
+    display:none;padding:0 20px 16px;
+    font-size:.9rem;color:var(--muted);line-height:1.7
+  }
+  .accordion-body.open{display:block}
+
+  .doc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:20px}
+  .doc-card{
+    background:var(--white);border:1px solid var(--border);
+    border-radius:var(--radius);padding:22px;
+    display:flex;flex-direction:column;gap:8px;
+    transition:box-shadow var(--transition),transform var(--transition)
+  }
+  .doc-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+  .doc-icon{font-size:1.8rem}
+  .doc-card h4{font-size:.92rem;color:var(--forest);font-weight:700}
+  .doc-card p{font-size:.8rem;color:var(--muted);line-height:1.5}
+  .doc-card .dl-btn{
+    margin-top:auto;background:var(--forest);color:var(--white);
+    padding:8px 16px;border-radius:6px;font-size:.8rem;font-weight:600;
+    text-decoration:none;text-align:center;font-family:inherit;
+    transition:background var(--transition);cursor:pointer;border:none
+  }
+  .doc-card .dl-btn:hover{background:var(--leaf)}
+
+  .job-card{
+    background:var(--white);border:1px solid var(--border);
+    border-radius:var(--radius);padding:26px 28px;
+    margin-bottom:16px;
+    display:flex;justify-content:space-between;align-items:flex-start;gap:20px;
+    transition:box-shadow var(--transition)
+  }
+  .job-card:hover{box-shadow:var(--shadow)}
+  .job-card h3{
+    font-family:var(--font-display);font-size:1.05rem;
+    color:var(--forest);margin-bottom:4px
+  }
+  .job-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+  .job-tag{
+    background:#e8f5ee;color:var(--forest);
+    padding:4px 12px;border-radius:50px;font-size:.76rem;font-weight:600
+  }
+  .job-apply{
+    background:var(--forest);color:var(--white);
+    padding:10px 24px;border-radius:8px;font-size:.85rem;
+    font-weight:600;text-decoration:none;white-space:nowrap;font-family:inherit;
+    transition:background var(--transition);cursor:pointer;border:none;flex-shrink:0
+  }
+  .job-apply:hover{background:var(--leaf)}
+
+  .event-row{
+    background:var(--white);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:22px 24px;
+    display:flex;gap:24px;align-items:center;
+    margin-bottom:14px;transition:transform var(--transition)
+  }
+  .event-row:hover{transform:translateX(6px)}
+  .event-date-box{
+    text-align:center;background:var(--forest);color:white;
+    border-radius:10px;padding:10px 16px;flex-shrink:0;
+    min-width:64px
+  }
+  .event-date-box .day{
+    font-size:1.5rem;font-weight:bold;line-height:1.1
+  }
+  .event-date-box .mon{
+    font-size:.72rem;text-transform:uppercase;
+    letter-spacing:1px;color:var(--gold)
+  }
+  .event-row h3{color:var(--forest);font-size:1rem;margin-bottom:4px}
+  .event-row p{color:var(--muted);font-size:.86rem;line-height:1.5}
+
+  .text-center{text-align:center}
+  .mb-8{margin-bottom:8px}
+  .mb-16{margin-bottom:16px}
+  .mb-32{margin-bottom:32px}
+  .mt-32{margin-top:32px}
+  .divider{border:none;border-top:1px solid var(--border);margin:44px 0}
+  .pill{
+    display:inline-block;background:#e8f5ee;color:var(--forest);
+    padding:4px 14px;border-radius:50px;font-size:.76rem;font-weight:700;
+    margin-bottom:16px
+  }
+  .highlight-box{
+    background:linear-gradient(135deg,#e8f5ee,#d4ede0);
+    border-left:4px solid var(--leaf);border-radius:0 8px 8px 0;
+    padding:20px 24px;margin:24px 0;
+    font-style:italic;color:var(--forest);font-size:1rem;
+    line-height:1.7
+  }
+
+  #backToTop{
+    position:fixed;bottom:30px;right:30px;z-index:999;
+    width:48px;height:48px;border-radius:50%;
+    background:var(--forest);color:var(--gold);
+    border:none;cursor:pointer;font-size:1.3rem;
+    box-shadow:0 4px 16px rgba(27,67,50,.3);
+    opacity:0;visibility:hidden;pointer-events:none;
+    transition:opacity var(--transition),visibility var(--transition),transform var(--transition);
+    display:flex;align-items:center;justify-content:center
+  }
+  #backToTop.show{opacity:1;visibility:visible;pointer-events:auto}
+  #backToTop:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(27,67,50,.4)}
+
+  #whatsapp-btn{
+    position:fixed;bottom:96px;right:30px;z-index:999;
+    width:56px;height:56px;border-radius:50%;
+    background:#25D366;color:white;
+    border:none;cursor:pointer;font-size:1.6rem;
+    box-shadow:0 4px 20px rgba(37,211,102,.4);
+    display:flex;align-items:center;justify-content:center;
+    text-decoration:none;
+    transition:transform .3s ease,box-shadow .3s ease;
+    animation:whatsappAttention 2s ease-in-out infinite
+  }
+  #whatsapp-btn:hover{transform:scale(1.1);box-shadow:0 8px 28px rgba(37,211,102,.5)}
+  @keyframes whatsappAttention{
+    0%,100%{transform:scale(1);box-shadow:0 4px 20px rgba(37,211,102,.4)}
+    25%{transform:scale(1.08);box-shadow:0 8px 32px rgba(37,211,102,.6)}
+    50%{transform:scale(1);box-shadow:0 4px 20px rgba(37,211,102,.4)}
+    75%{transform:scale(1.08);box-shadow:0 8px 32px rgba(37,211,102,.6)}
+  }
+
+  .highlight-alt{
+    background:linear-gradient(135deg,var(--forest),var(--forest-light));
+    border-radius:var(--radius);padding:32px;color:var(--white);height:100%
+  }
+  .highlight-alt h3{
+    font-family:var(--font-display);font-size:1.3rem;
+    color:var(--gold);margin-bottom:18px
+  }
+  .highlight-stat{margin-bottom:16px}
+  .highlight-stat .num{
+    font-size:1.8rem;font-weight:bold;color:var(--leaf)
+  }
+  .highlight-stat .desc{
+    font-size:.85rem;color:rgba(255,255,255,.7)
+  }
+
+  footer{
+    background:#0d2218;color:rgba(255,255,255,.7);
+    padding:56px 6% 28px
+  }
+  .footer-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr 1fr;
+    gap:40px;margin-bottom:36px
+  }
+  .footer-brand{
+    font-family:var(--font-display);
+    font-size:1.15rem;color:var(--gold);
+    margin-bottom:12px
+  }
+  footer h4{
+    color:var(--white);font-size:.85rem;
+    margin-bottom:14px;text-transform:uppercase;letter-spacing:1px
+  }
+  footer ul{list-style:none}
+  footer ul li{margin-bottom:7px}
+  footer ul li a{
+    color:rgba(255,255,255,.55);
+    text-decoration:none;font-size:.86rem;
+    transition:color var(--transition);
+    cursor:pointer
+  }
+  footer ul li a:hover{color:var(--gold)}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.08);
+    padding-top:20px;
+    display:flex;justify-content:space-between;flex-wrap:wrap;
+    gap:10px;font-size:.8rem
+  }
+
+  .vm-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+    gap:28px;max-width:900px;margin:0 auto
+  }
+  .vm-card{
+    background:var(--white);border-radius:var(--radius);
+    padding:34px 30px;box-shadow:var(--shadow);text-align:center
+  }
+  .vm-card.vision{border-top:4px solid var(--leaf)}
+  .vm-card.mission{border-top:4px solid var(--gold)}
+  .vm-card .icon{font-size:2.3rem;margin-bottom:14px}
+  .vm-card h3{
+    font-family:var(--font-display);color:var(--forest);
+    font-size:1.25rem;margin-bottom:12px
+  }
+  .vm-card p{color:var(--muted);line-height:1.65}
+
+  .whatsapp-cta{
+    background:linear-gradient(135deg,#075e54,#128C7E,#25D366);
+    border-radius:var(--radius);padding:48px 36px;text-align:center;color:var(--white)
+  }
+  .whatsapp-cta .wa-icon{font-size:3.5rem;margin-bottom:16px}
+  .whatsapp-cta h3{font-size:1.6rem;margin-bottom:10px}
+  .whatsapp-cta p{font-size:1rem;opacity:.9;margin-bottom:24px}
+  .btn-whatsapp{
+    display:inline-flex;align-items:center;gap:10px;
+    background:#25D366;color:var(--white);
+    padding:16px 36px;border-radius:50px;
+    font-size:1.05rem;font-weight:700;text-decoration:none;
+    transition:transform var(--transition),box-shadow var(--transition);
+    box-shadow:0 6px 24px rgba(37,211,102,.4)
+  }
+  .btn-whatsapp:hover{transform:translateY(-3px);box-shadow:0 10px 32px rgba(37,211,102,.5)}
+
+  @media(max-width:1100px){
+    .nav-links{
+      display:none;flex-direction:column;position:absolute;
+      top:var(--nav-h);left:0;right:0;background:var(--forest);
+      padding:8px 0;gap:0;max-height:calc(100vh - var(--nav-h));
+      overflow-y:auto;box-shadow:0 12px 32px rgba(0,0,0,.3)
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{
+      height:auto;line-height:1;padding:13px 24px;
+      border-bottom:1px solid rgba(255,255,255,.06)
+    }
+    .nav-links a.active{border-bottom-color:var(--gold)}
+    #ham{display:block}
+  }
+  @media(max-width:900px){
+    .footer-grid{grid-template-columns:1fr 1fr;gap:30px}
+    .contact-grid{grid-template-columns:1fr;gap:36px}
+    .two-col{grid-template-columns:1fr;gap:36px}
+  }
+  @media(max-width:768px){
+    .stats-bar{grid-template-columns:1fr 1fr}
+    .stat-item:nth-child(odd){border-right:1px solid var(--border)}
+    .stat-item:nth-child(even){border-right:none}
+    .stat-item:nth-child(3){border-right:1px solid var(--border)}
+    .stat-item:last-child,.stat-item:nth-child(4){border-right:none}
+    .stat-item{padding:20px 12px}
+    .stat-num{font-size:1.8rem}
+    .hero h1{font-size:clamp(1.6rem,7vw,2.4rem)}
+    .btn-primary,.btn-outline{padding:12px 24px;font-size:.88rem}
+    .section{padding:55px 5%}
+    .page-hero{padding:50px 5% 44px}
+    .event-row{flex-direction:column;gap:12px;align-items:flex-start}
+    .event-row h3{font-size:.92rem}
+    .job-card{flex-direction:column;gap:14px}
+    .job-apply{width:100%;text-align:center}
+  }
+  @media(max-width:550px){
+    .footer-grid{grid-template-columns:1fr}
+    .stats-bar{grid-template-columns:1fr 1fr}
+    .cards-grid{grid-template-columns:1fr}
+    .gallery-grid{grid-template-columns:repeat(2,1fr)}
+    .hero-btns{flex-direction:column;align-items:center;width:100%}
+    .hero-btns .btn-primary,.hero-btns .btn-outline{width:100%;justify-content:center}
+    .vm-grid{grid-template-columns:1fr}
+  }
+
+  .reveal{
+    opacity:0;transform:translateY(30px);
+    transition:opacity .6s ease,transform .6s ease
+  }
+  .reveal.visible{opacity:1;transform:translateY(0)}
+
+  #splash{
+    position:fixed;inset:0;z-index:99999;
+    background:linear-gradient(145deg,#0d2218,#1B4332 50%,#2d6a4f);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    overflow:hidden;transition:opacity .6s ease,visibility .6s ease
+  }
+  #splash.hide{opacity:0;visibility:hidden;pointer-events:none}
+  .splash-inner{
+    text-align:center;position:relative;z-index:2;
+    display:flex;flex-direction:column;align-items:center
+  }
+  .splash-logo-wrap{position:relative;margin-bottom:16px}
+  .splash-logo-wrap::before{
+    content:'';position:absolute;inset:-20px;
+    border-radius:50%;
+    background:radial-gradient(circle,rgba(82,183,136,.25),transparent 70%);
+    animation:splashPulse 3s ease-in-out infinite
+  }
+  @keyframes splashPulse{
+    0%,100%{transform:scale(1);opacity:.6}
+    50%{transform:scale(1.12);opacity:1}
+  }
+  .splash-logo{
+    height:130px;width:auto;border-radius:16px;
+    animation:splashLogoIn 1s ease-out forwards;
+    box-shadow:0 8px 40px rgba(82,183,136,.3)
+  }
+  @keyframes splashLogoIn{
+    0%{transform:scale(0) rotate(-15deg);opacity:0}
+    60%{transform:scale(1.08) rotate(2deg)}
+    100%{transform:scale(1) rotate(0);opacity:1}
+  }
+  .splash-title{
+    font-family:Georgia,serif;font-size:clamp(1.6rem,4vw,2.6rem);
+    color:var(--gold);font-weight:bold;letter-spacing:2px;
+    opacity:0;animation:splashFadeUp .8s .3s ease-out forwards
+  }
+  .splash-title span{color:var(--leaf)}
+  .splash-tagline{
+    font-size:clamp(.88rem,1.6vw,1.05rem);
+    color:rgba(255,255,255,.6);font-style:italic;
+    margin-top:6px;letter-spacing:.5px;
+    opacity:0;animation:splashFadeUp .8s .6s ease-out forwards
+  }
+  @keyframes splashFadeUp{
+    0%{opacity:0;transform:translateY(20px)}
+    100%{opacity:1;transform:translateY(0)}
+  }
+  .splash-progress-ring{
+    position:relative;width:120px;height:120px;margin:32px auto 0
+  }
+  .splash-progress-ring svg{
+    transform:rotate(-90deg);width:120px;height:120px
+  }
+  .splash-progress-ring .bg{
+    fill:none;stroke:rgba(255,255,255,.08);stroke-width:4
+  }
+  .splash-progress-ring .fg{
+    fill:none;stroke:var(--gold);stroke-width:4;
+    stroke-linecap:round;
+    stroke-dasharray:339.292;
+    stroke-dashoffset:339.292;
+    animation:splashProgress 10s linear forwards
+  }
+  @keyframes splashProgress{
+    0%{stroke-dashoffset:339.292}
+    100%{stroke-dashoffset:0}
+  }
+  .splash-percent{
+    position:absolute;inset:0;display:flex;
+    align-items:center;justify-content:center;
+    font-family:Georgia,serif;font-size:1.6rem;
+    font-weight:bold;color:var(--gold)
+  }
+  .splash-leaf{
+    position:absolute;font-size:1.4rem;opacity:0;
+    animation:splashLeafFloat 6s ease-in-out infinite;
+    z-index:1;pointer-events:none
+  }
+  .splash-leaf:nth-child(1){top:10%;left:8%;animation-delay:0s;font-size:1.8rem;opacity:.3}
+  .splash-leaf:nth-child(2){top:25%;right:12%;animation-delay:1.2s;font-size:1.2rem;opacity:.25}
+  .splash-leaf:nth-child(3){bottom:20%;left:15%;animation-delay:2.8s;font-size:2rem;opacity:.2}
+  .splash-leaf:nth-child(4){bottom:35%;right:8%;animation-delay:4s;font-size:1rem;opacity:.3}
+  .splash-leaf:nth-child(5){top:50%;left:5%;animation-delay:5.5s;font-size:1.6rem;opacity:.2}
+  .splash-leaf:nth-child(6){top:15%;right:30%;animation-delay:3.2s;font-size:1.1rem;opacity:.25}
+  @keyframes splashLeafFloat{
+    0%{transform:translateY(0) rotate(0deg);opacity:0}
+    10%{opacity:.3}
+    50%{transform:translateY(-60px) rotate(180deg);opacity:.3}
+    90%{opacity:.3}
+    100%{transform:translateY(-100px) rotate(360deg);opacity:0}
+  }
+  .splash-dots{display:flex;gap:8px;margin-top:20px;opacity:0;animation:splashFadeUp .6s .8s ease-out forwards}
+  .splash-dots span{
+    width:10px;height:10px;border-radius:50%;
+    background:var(--leaf);display:block;
+    animation:splashDot 1.4s ease-in-out infinite
+  }
+  .splash-dots span:nth-child(2){animation-delay:.2s;background:var(--gold)}
+  .splash-dots span:nth-child(3){animation-delay:.4s;background:var(--leaf)}
+  @keyframes splashDot{
+    0%,80%,100%{transform:scale(.5);opacity:.3}
+    40%{transform:scale(1);opacity:1}
+  }
+  body.splash-active{overflow:hidden;height:100vh}
+  body.splash-done{overflow:auto;height:auto}
+</style>
+</head>
+<body class="splash-active">
+
+<div id="splash">
+  <div class="splash-leaf"><i class="fas fa-leaf"></i></div>
+  <div class="splash-leaf"><i class="fas fa-leaf"></i></div>
+  <div class="splash-leaf"><i class="fas fa-leaf"></i></div>
+  <div class="splash-leaf"><i class="fas fa-leaf"></i></div>
+  <div class="splash-leaf"><i class="fas fa-leaf"></i></div>
+  <div class="splash-leaf"><i class="fas fa-leaf"></i></div>
+  <div class="splash-inner">
+    <div class="splash-logo-wrap">
+      <img src="logo.jpg" alt="KECA Logo" class="splash-logo">
+    </div>
+    <div class="splash-title">Kibaha Environmental<br><span>Conservation Action</span></div>
+    <div class="splash-tagline">"Conserving the Environment, Building a Sustainable Future"</div>
+    <div class="splash-progress-ring">
+      <svg viewBox="0 0 120 120">
+        <circle class="bg" cx="60" cy="60" r="54"/>
+        <circle class="fg" cx="60" cy="60" r="54"/>
+      </svg>
+      <div class="splash-percent" id="splashPercent">0%</div>
+    </div>
+    <div class="splash-dots">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</div>
+
+<nav id="nav">
+  <a class="nav-brand" onclick="showPage('home')" tabindex="0" role="button" aria-label="KECA Home">
+    <img src="logo.jpg" alt="KECA Logo" class="nav-logo">
+    <span>KECA</span>
+  </a>
+  <button id="ham" onclick="toggleMobile()" aria-label="Toggle navigation menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks" role="navigation" aria-label="Main navigation">
+    <li><a href="#" onclick="nav('home')" data-page="home">Home</a></li>
+    <li><a href="#" onclick="nav('about')" data-page="about">About Us</a></li>
+    <li><a href="#" onclick="nav('programmes')" data-page="programmes">Programmes</a></li>
+    <li><a href="#" onclick="nav('projects')" data-page="projects">Projects</a></li>
+    <li><a href="#" onclick="nav('impact')" data-page="impact">Impact</a></li>
+    <li><a href="#" onclick="nav('news')" data-page="news">News</a></li>
+    <li><a href="#" onclick="nav('gallery')" data-page="gallery">Gallery</a></li>
+    <li><a href="#" onclick="nav('get-involved')" data-page="get-involved">Get Involved</a></li>
+    <li><a href="#" onclick="nav('donate')" data-page="donate">Donate</a></li>
+    <li><a href="#" onclick="nav('contact')" data-page="contact">Contact</a></li>
+    <li><a href="#" onclick="nav('transparency')" data-page="transparency">Transparency</a></li>
+    <li><a href="#" onclick="nav('careers')" data-page="careers">Careers</a></li>
+  </ul>
+</nav>
+
+<a id="whatsapp-btn" href="https://wa.me/255724637233" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<button id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<div id="lightbox" onclick="closeLightbox()" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="lb-close" onclick="closeLightbox(event)">&#10005;</div>
+  <div class="lb-content" id="lbContent"></div>
+  <div class="lb-label" id="lbLabel"></div>
+</div>
+
+<!-- PAGE: HOME -->
+<div class="page active" id="page-home">
+  <section class="hero">
+    <img src="logo.jpg" alt="KECA Logo" class="hero-logo">
+    <h1>Kibaha Environmental<br><span>Conservation Action</span></h1>
+    <p class="hero-tagline">"Conserving the Environment, Building a Sustainable Future"</p>
+    <div class="hero-btns">
+      <a class="btn-primary" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fab fa-whatsapp"></i> Get Involved</a>
+      <a class="btn-outline" onclick="nav('about')"><i class="fas fa-info-circle"></i> Learn More</a>
+    </div>
+  </section>
+
+  <div class="stats-bar">
+    <div class="stat-item"><div class="stat-num">15,000+</div><div class="stat-label">Trees Planted</div></div>
+    <div class="stat-item"><div class="stat-num">500+</div><div class="stat-label">Youth Trained</div></div>
+    <div class="stat-item"><div class="stat-num">120+</div><div class="stat-label">Beehives</div></div>
+    <div class="stat-item"><div class="stat-num">8</div><div class="stat-label">Wards Reached</div></div>
+    <div class="stat-item"><div class="stat-num">4</div><div class="stat-label">Active Projects</div></div>
+  </div>
+
+  <section class="section">
+    <div class="vm-grid reveal">
+      <div class="vm-card vision">
+        <div class="icon"><i class="fas fa-eye"></i></div>
+        <h3>Our Vision</h3>
+        <p>A sustainable and resilient community in the Coast Region where people and nature thrive together through responsible environmental stewardship.</p>
+      </div>
+      <div class="vm-card mission">
+        <div class="icon"><i class="fas fa-bullseye"></i></div>
+        <h3>Our Mission</h3>
+        <p>To empower local communities, especially youth and women, with knowledge, skills, and resources to conserve the environment while improving livelihoods.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="section-label reveal">What We Do</div>
+    <h2 class="section-title reveal">Our Core Programmes</h2>
+    <p class="section-sub reveal">Practical, community-driven initiatives that deliver measurable environmental and social impact.</p>
+    <div class="cards-grid">
+      <div class="card reveal">
+        <div class="card-image" onclick="openImg('the owner of Keca.or.tz.jpg','Tree Planting &amp; Restoration')">
+          <img src="the owner of Keca.or.tz.jpg" alt="Tree Planting">
+          <div class="img-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="card-body"><h3>Tree Planting &amp; Restoration</h3><p>Reforesting degraded land with indigenous species to restore biodiversity, prevent soil erosion, and improve water retention across Kibaha's landscape.</p></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-image" onclick="openImg('forest bamboo.png','Bamboo Farming')">
+          <img src="forest bamboo.png" alt="Bamboo Farming">
+          <div class="img-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="card-body"><h3>Bamboo Farming</h3><p>Promoting fast-growing bamboo as a sustainable alternative to timber for construction, crafts, and bio-energy while sequestering carbon.</p></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-image" onclick="openImg('people in follen.jpg','Youth &amp; Women Empowerment')">
+          <img src="people in follen.jpg" alt="Youth and Women Empowerment">
+          <div class="img-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="card-body"><h3>Youth &amp; Women Empowerment</h3><p>Equipping young people and women with vocational skills, environmental education, and green enterprise opportunities for sustainable livelihoods.</p></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-image" onclick="openImg('beekeeping.png','Beekeeping &amp; Biodiversity')">
+          <img src="beekeeping.png" alt="Beekeeping and Biodiversity">
+          <div class="img-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="card-body"><h3>Beekeeping &amp; Biodiversity</h3><p>Supporting apiary-based livelihoods that incentivize forest protection, enhance crop pollination, and produce high-quality honey for local markets.</p></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-image" onclick="openImg('water.png','Water &amp; Sanitation')">
+          <img src="water.png" alt="Water &amp; Sanitation">
+          <div class="img-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="card-body"><h3>Water &amp; Sanitation</h3><p>Improving access to clean water and promoting sustainable sanitation practices through community-managed water points and hygiene education.</p></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-image" onclick="openImg('waste.png','Waste Management')">
+          <img src="waste.png" alt="Waste Management">
+          <div class="img-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="card-body"><h3>Waste Management</h3><p>Establishing community-based recycling, composting, and waste reduction programs to reduce pollution and create green jobs.</p></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-image" onclick="openImg('bee hives image.jpg','Apiculture &amp; Bamboo Training Centre')">
+          <img src="bee hives image.jpg" alt="Apiculture and Bamboo Training Centre">
+          <div class="img-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="card-body">
+          <h3>Apiculture &amp; Bamboo Training Centre</h3>
+          <p>With the funding from the Germany ministry of development cooperation (BMZ), Shmidts and Weltweit KECA established Apiculture and Bamboo Training Centre. Transforming the Centre to becoming a vocational training center for Apiculture and Bamboo. Reforestation and clean Energy programs for conservation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark text-center">
+    <div class="section-label reveal">Take Action</div>
+    <h2 class="section-title reveal">Join Us in Making a Difference</h2>
+    <p class="section-sub reveal" style="margin-left:auto;margin-right:auto">Every tree planted, every youth trained, every beehive established brings us closer to a sustainable future. Your support makes it possible.</p>
+    <div class="hero-btns" style="justify-content:center">
+      <a class="btn-primary" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fab fa-whatsapp"></i> Volunteer With Us</a>
+      <a class="btn-outline" onclick="nav('donate')"><i class="fas fa-hand-holding-usd"></i> Support Our Work</a>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE: ABOUT -->
+<div class="page" id="page-about">
+  <div class="page-hero">
+    <h1>About KECA</h1>
+    <p>Rooted in community, driven by purpose — our story and mission to restore the environment and uplift lives in Tanzania's Coast Region.</p>
+  </div>
+
+  <section class="section">
+    <div class="two-col">
+      <div class="reveal">
+        <div class="section-label">Our Story</div>
+        <h2 class="section-title">Who We Are</h2>
+        <p style="color:var(--muted);margin-bottom:16px">Kibaha Environmental Conservation Action (KECA) is a community-based organization established in 2018 by a group of passionate environmentalists and youth leaders in Kibaha District, Coast Region, Tanzania.</p>
+        <p style="color:var(--muted);margin-bottom:16px">What started as a small tree-planting initiative has grown into a comprehensive environmental conservation movement engaging thousands of community members across eight wards. We believe that lasting environmental change begins with empowered communities.</p>
+        <p style="color:var(--muted)">Today, KECA runs six core programmes spanning reforestation, bamboo farming, beekeeping, youth empowerment, water and sanitation, and waste management — all driven by local leadership and community participation.</p>
+      </div>
+      <div class="reveal">
+        <div class="highlight-alt">
+          <h3><i class="fas fa-quote-left" style="margin-right:8px"></i> Our Approach</h3>
+          <div class="highlight-stat"><div class="num">Community-Led</div><div class="desc">Every project is designed with and by the people it serves</div></div>
+          <div class="highlight-stat"><div class="num">Evidence-Based</div><div class="desc">Data-driven decision-making for maximum impact</div></div>
+          <div class="highlight-stat"><div class="num">Sustainable</div><div class="desc">Building long-term capacity, not short-term dependency</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt text-center">
+    <div class="section-label reveal">Our Values</div>
+    <h2 class="section-title reveal">What Guides Us</h2>
+    <div class="values-grid" style="margin-top:20px">
+      <div class="value-card reveal"><div class="vi"><i class="fas fa-handshake"></i></div><h4>Integrity</h4><p>Transparent, honest, and accountable in all we do</p></div>
+      <div class="value-card reveal"><div class="vi"><i class="fas fa-users"></i></div><h4>Community</h4><p>Local ownership and participation drive our success</p></div>
+      <div class="value-card reveal"><div class="vi"><i class="fas fa-leaf"></i></div><h4>Sustainability</h4><p>Solutions that last for generations to come</p></div>
+      <div class="value-card reveal"><div class="vi"><i class="fas fa-lightbulb"></i></div><h4>Innovation</h4><p>Creative, adaptive approaches to environmental challenges</p></div>
+      <div class="value-card reveal"><div class="vi"><i class="fas fa-heart"></i></div><h4>Compassion</h4><p>Empathy and respect for people and nature</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-label reveal text-center">Our Objectives</div>
+    <h2 class="section-title reveal text-center">What We Aim to Achieve</h2>
+    <div class="objectives-grid" style="margin-top:20px">
+      <div class="obj-card reveal"><h4>Restore Degraded Land</h4><p>Reforest 500 hectares with indigenous trees and bamboo by 2028</p></div>
+      <div class="obj-card reveal"><h4>Empower Youth</h4><p>Train 2,000 young people in green skills and sustainable enterprise</p></div>
+      <div class="obj-card reveal"><h4>Protect Biodiversity</h4><p>Establish 500 beehives and create pollinator corridors across Kibaha</p></div>
+      <div class="obj-card reveal"><h4>Improve Water Access</h4><p>Support 20 communities with sustainable water and sanitation solutions</p></div>
+      <div class="obj-card reveal"><h4>Reduce Waste</h4><p>Divert 50 tons of waste from landfills through recycling and composting</p></div>
+      <div class="obj-card reveal"><h4>Build Resilience</h4><p>Strengthen community capacity to adapt to climate change impacts</p></div>
+    </div>
+  </section>
+
+  <section class="section section-alt text-center">
+    <div class="section-label reveal">Our Team</div>
+    <h2 class="section-title reveal">Meet the People Behind KECA</h2>
+    <div class="team-grid" style="margin-top:20px;max-width:600px;margin-left:auto;margin-right:auto">
+      <div class="team-card reveal">
+        <div class="team-avatar" onclick="openImg('chairperson.jpg','Chairperson of KECA')">
+          <img src="chairperson.jpg" alt="Chairperson of KECA">
+          <div class="img-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="team-info"><h3>Chairperson</h3><span>Board of Trustees, KECA</span></div>
+      </div>
+      <div class="team-card reveal">
+        <div class="team-avatar" onclick="openImg('the owner of Keca.or.tz.jpg','Director of KECA')">
+          <img src="the owner of Keca.or.tz.jpg" alt="Director of KECA">
+          <div class="img-overlay"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="team-info"><h3>The Director</h3><span>Executive Director, KECA</span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE: PROGRAMMES -->
+<div class="page" id="page-programmes">
+  <div class="page-hero">
+    <h1>Our Programmes</h1>
+    <p>Integrated, community-driven initiatives designed to restore ecosystems, build livelihoods, and create lasting environmental change.</p>
+  </div>
+
+  <section class="section">
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="tab-tree" role="tab">Tree Planting</button>
+      <button class="tab-btn" data-tab="tab-bamboo" role="tab">Bamboo</button>
+      <button class="tab-btn" data-tab="tab-youth" role="tab">Youth &amp; Women</button>
+      <button class="tab-btn" data-tab="tab-bee" role="tab">Beekeeping</button>
+      <button class="tab-btn" data-tab="tab-water" role="tab">Water &amp; Sanitation</button>
+      <button class="tab-btn" data-tab="tab-waste" role="tab">Waste Management</button>
+    </div>
+
+    <div class="tab-content active" id="tab-tree">
+      <div class="two-col">
+        <div class="reveal">
+          <h3 style="font-family:var(--font-display);color:var(--forest);font-size:1.4rem;margin-bottom:14px"><i class="fas fa-tree" style="color:var(--leaf);margin-right:8px"></i> Tree Planting &amp; Forest Restoration</h3>
+          <p style="color:var(--muted);margin-bottom:16px">Our flagship programme focuses on restoring degraded landscapes through mass tree planting of indigenous species, agroforestry, and community-managed tree nurseries.</p>
+          <ul class="check-list">
+            <li>Over 15,000 trees planted since 2018</li>
+            <li>Community-managed tree nurseries producing 10,000+ seedlings annually</li>
+            <li>Agroforestry integration with local farms for food security</li>
+            <li>Mangrove restoration along coastal areas</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="highlight-alt">
+            <h3><i class="fas fa-chart-line"></i> Impact</h3>
+            <div class="highlight-stat"><div class="num">15,000+</div><div class="desc">Trees Planted</div></div>
+            <div class="highlight-stat"><div class="num">45</div><div class="desc">Hectares Restored</div></div>
+            <div class="highlight-stat"><div class="num">8</div><div class="desc">Active Community Nurseries</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-bamboo">
+      <div class="two-col">
+        <div class="reveal">
+          <h3 style="font-family:var(--font-display);color:var(--forest);font-size:1.4rem;margin-bottom:14px"><i class="fas fa-seedling" style="color:var(--leaf);margin-right:8px"></i> Bamboo Farming &amp; Products</h3>
+          <p style="color:var(--muted);margin-bottom:16px">Promoting bamboo as a sustainable, fast-growing alternative to timber. Bamboo sequesters carbon rapidly, prevents soil erosion, and provides raw material for construction, crafts, and bio-energy.</p>
+          <ul class="check-list">
+            <li>Training farmers in bamboo cultivation and management</li>
+            <li>Establishing bamboo nurseries and demonstration plots</li>
+            <li>Supporting bamboo craft enterprises for income generation</li>
+            <li>Carbon sequestration monitoring and reporting</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="highlight-alt">
+            <h3><i class="fas fa-chart-line"></i> Impact</h3>
+            <div class="highlight-stat"><div class="num">5,000+</div><div class="desc">Bamboo Seedlings Distributed</div></div>
+            <div class="highlight-stat"><div class="num">120</div><div class="desc">Farmers Trained</div></div>
+            <div class="highlight-stat"><div class="num">30</div><div class="desc">Acres Under Cultivation</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-youth">
+      <div class="two-col">
+        <div class="reveal">
+          <h3 style="font-family:var(--font-display);color:var(--forest);font-size:1.4rem;margin-bottom:14px"><i class="fas fa-hand-holding-heart" style="color:var(--leaf);margin-right:8px"></i> Youth &amp; Women Empowerment</h3>
+          <p style="color:var(--muted);margin-bottom:16px">Equipping young people and women with environmental education, vocational skills, and green enterprise opportunities to create sustainable livelihoods while protecting the environment.</p>
+          <ul class="check-list">
+            <li>Environmental education in schools and communities</li>
+            <li>Vocational training in sustainable agriculture and crafts</li>
+            <li>Green enterprise incubation and mentorship</li>
+            <li>Leadership development and community organizing</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="highlight-alt">
+            <h3><i class="fas fa-chart-line"></i> Impact</h3>
+            <div class="highlight-stat"><div class="num">500+</div><div class="desc">Youth Trained</div></div>
+            <div class="highlight-stat"><div class="num">200+</div><div class="desc">Women Engaged</div></div>
+            <div class="highlight-stat"><div class="num">15</div><div class="desc">Green Enterprises Launched</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-bee">
+      <div class="two-col">
+        <div class="reveal">
+          <h3 style="font-family:var(--font-display);color:var(--forest);font-size:1.4rem;margin-bottom:14px"><i class="fas fa-leaf" style="color:var(--leaf);margin-right:8px"></i> Beekeeping &amp; Biodiversity</h3>
+          <p style="color:var(--muted);margin-bottom:16px">Supporting beekeeping as a livelihood that incentivizes forest protection, enhances crop pollination, and produces high-quality honey for local and regional markets.</p>
+          <ul class="check-list">
+            <li>Training in modern beekeeping techniques</li>
+            <li>Distribution of beehives and equipment</li>
+            <li>Honey processing and marketing support</li>
+            <li>Pollinator corridor establishment</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="highlight-alt">
+            <h3><i class="fas fa-chart-line"></i> Impact</h3>
+            <div class="highlight-stat"><div class="num">120+</div><div class="desc">Beehives Established</div></div>
+            <div class="highlight-stat"><div class="num">80</div><div class="desc">Beekeepers Trained</div></div>
+            <div class="highlight-stat"><div class="num">2.5</div><div class="desc">Tons of Honey Annually</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-water">
+      <div class="two-col">
+        <div class="reveal">
+          <h3 style="font-family:var(--font-display);color:var(--forest);font-size:1.4rem;margin-bottom:14px"><i class="fas fa-water" style="color:var(--leaf);margin-right:8px"></i> Water &amp; Sanitation</h3>
+          <p style="color:var(--muted);margin-bottom:16px">Improving access to clean water and promoting sustainable sanitation practices through community-managed water points, hygiene education, and watershed protection.</p>
+          <ul class="check-list">
+            <li>Community water point construction and maintenance</li>
+            <li>WASH (Water, Sanitation &amp; Hygiene) education</li>
+            <li>Watershed protection and riparian restoration</li>
+            <li>Rainwater harvesting systems for schools</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="highlight-alt">
+            <h3><i class="fas fa-chart-line"></i> Impact</h3>
+            <div class="highlight-stat"><div class="num">6</div><div class="desc">Community Water Points</div></div>
+            <div class="highlight-stat"><div class="num">3,000+</div><div class="desc">People with Clean Water Access</div></div>
+            <div class="highlight-stat"><div class="num">10</div><div class="desc">Schools with Hygiene Programs</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-content" id="tab-waste">
+      <div class="two-col">
+        <div class="reveal">
+          <h3 style="font-family:var(--font-display);color:var(--forest);font-size:1.4rem;margin-bottom:14px"><i class="fas fa-recycle" style="color:var(--leaf);margin-right:8px"></i> Waste Management</h3>
+          <p style="color:var(--muted);margin-bottom:16px">Establishing community-based recycling, composting, and waste reduction programs to reduce pollution, create green jobs, and promote a circular economy.</p>
+          <ul class="check-list">
+            <li>Community recycling collection points</li>
+            <li>Composting training and demonstration sites</li>
+            <li>Plastic waste reduction campaigns</li>
+            <li>Upcycling and waste-to-product enterprises</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="highlight-alt">
+            <h3><i class="fas fa-chart-line"></i> Impact</h3>
+            <div class="highlight-stat"><div class="num">15</div><div class="desc">Recycling Points Established</div></div>
+            <div class="highlight-stat"><div class="num">8</div><div class="desc">Tons of Waste Diverted</div></div>
+            <div class="highlight-stat"><div class="num">25</div><div class="desc">Green Jobs Created</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark text-center">
+    <div class="section-label reveal">Get Involved</div>
+    <h2 class="section-title reveal">Support a Programme</h2>
+    <p class="section-sub reveal" style="margin-left:auto;margin-right:auto">Your contribution, whether time, resources, or expertise, helps us scale our impact across the Coast Region.</p>
+    <a class="btn-primary" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fab fa-whatsapp"></i> Contact Us to Participate</a>
+  </section>
+</div>
+
+<!-- PAGE: PROJECTS -->
+<div class="page" id="page-projects">
+  <div class="page-hero">
+    <h1>Our Projects</h1>
+    <p>From tree planting to water access — explore the on-the-ground initiatives making a difference in Kibaha communities.</p>
+  </div>
+
+  <section class="section">
+    <div class="section-label reveal">Current Work</div>
+    <h2 class="section-title reveal">Active &amp; Completed Projects</h2>
+    <div style="margin-top:24px">
+      <div class="project-card reveal">
+        <div class="project-stripe"></div>
+        <div class="project-body">
+          <h3>Kibaha Green Schools Initiative</h3>
+          <p>Establishing tree nurseries, school gardens, and environmental clubs in 10 primary and secondary schools across Kibaha District. Students learn hands-on conservation while greening their school compounds.</p>
+          <span class="status-badge status-ongoing"><i class="fas fa-spinner"></i> Ongoing</span>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-stripe"></div>
+        <div class="project-body">
+          <h3>Bamboo for Livelihoods Project</h3>
+          <p>Training 120 smallholder farmers in bamboo cultivation, management, and processing. Establishing bamboo nurseries and demonstration plots to promote bamboo as a sustainable cash crop and timber alternative.</p>
+          <span class="status-badge status-ongoing"><i class="fas fa-spinner"></i> Ongoing</span>
+        </div>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-stripe"></div>
+        <div class="project-body">
+          <h3>Coast Region Beekeeping Network</h3>
+          <p>Creating a network of 80 beekeepers across 8 wards, providing training, beehives, equipment, and market linkages. The project protects forests by giving communities an economic stake in conservation.</p>
+          <span class="status-badge status-ongoing"><i class="fas fa-spinner"></i> Ongoing</span>
+        </div>
+      </div>
+      <div class="project-card completed reveal">
+        <div class="project-stripe"></div>
+        <div class="project-body">
+          <h3>Mwera Community Water Project</h3>
+          <p>Constructed 2 community water points serving 500+ households in Mwera ward. Included hygiene education and formation of a community water management committee for long-term sustainability.</p>
+          <span class="status-badge status-completed"><i class="fas fa-check-circle"></i> Completed 2024</span>
+        </div>
+      </div>
+      <div class="project-card completed reveal">
+        <div class="project-stripe"></div>
+        <div class="project-body">
+          <h3>Kibaha Coastal Mangrove Restoration</h3>
+          <p>Planted 8,000 mangrove seedlings along 3km of coastline to restore critical coastal ecosystems, protect against erosion, and support fisheries. Community volunteers led the planting and monitoring.</p>
+          <span class="status-badge status-completed"><i class="fas fa-check-circle"></i> Completed 2023</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE: IMPACT -->
+<div class="page" id="page-impact">
+  <div class="page-hero">
+    <h1>Our Impact</h1>
+    <p>Real results, real change — the numbers and stories that show what community-led conservation can achieve.</p>
+  </div>
+
+  <section class="section section-dark text-center">
+    <div class="section-label reveal">By the Numbers</div>
+    <h2 class="section-title reveal">Our Reach in Numbers</h2>
+    <div class="impact-grid" style="margin-top:20px">
+      <div class="impact-card reveal"><span class="impact-num">15,000+</span><span class="impact-desc">Trees Planted</span></div>
+      <div class="impact-card reveal"><span class="impact-num">500+</span><span class="impact-desc">Youth Trained</span></div>
+      <div class="impact-card reveal"><span class="impact-num">120+</span><span class="impact-desc">Beehives Established</span></div>
+      <div class="impact-card reveal"><span class="impact-num">5,000+</span><span class="impact-desc">Bamboo Seedlings</span></div>
+      <div class="impact-card reveal"><span class="impact-num">3,000+</span><span class="impact-desc">People with Clean Water</span></div>
+      <div class="impact-card reveal"><span class="impact-num">8</span><span class="impact-desc">Wards Reached</span></div>
+      <div class="impact-card reveal"><span class="impact-num">45</span><span class="impact-desc">Hectares Restored</span></div>
+      <div class="impact-card reveal"><span class="impact-num">25</span><span class="impact-desc">Green Jobs Created</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-label reveal text-center">Testimonials</div>
+    <h2 class="section-title reveal text-center">Voices from the Community</h2>
+    <div class="testimonial-grid" style="margin-top:20px">
+      <div class="testimonial reveal" style="background:var(--white);border:1px solid var(--border)">
+        <p>"KECA taught me modern beekeeping and gave me my first hives. Now I harvest over 50kg of honey each season and can support my family. The forest near my farm is healthier because I protect the bees."</p>
+        <div class="author">- Mwanaisha Juma</div>
+        <div class="role">Beekeeper, Msonga Ward</div>
+      </div>
+      <div class="testimonial reveal" style="background:var(--white);border:1px solid var(--border)">
+        <p>"Before KECA's water project, we walked 3km every day to fetch water. Now we have a clean water point in our village. The children are healthier and girls have more time for school."</p>
+        <div class="author">- Hamisi Rashid</div>
+        <div class="role">Community Leader, Mwera Ward</div>
+      </div>
+      <div class="testimonial reveal" style="background:var(--white);border:1px solid var(--border)">
+        <p>"As a young person, I struggled to find meaningful work. KECA's youth programme trained me in sustainable agriculture and helped me start a tree nursery. I now supply seedlings to schools and farms."</p>
+        <div class="author">- Amina Hassan</div>
+        <div class="role">Green Entrepreneur, Kibaha</div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE: NEWS -->
+<div class="page" id="page-news">
+  <div class="page-hero">
+    <h1>News &amp; Updates</h1>
+    <p>Stay informed about KECA's latest activities, success stories, and upcoming events across the Coast Region.</p>
+  </div>
+
+  <section class="section">
+    <div class="news-grid">
+      <div class="news-card reveal">
+        <div class="news-img"><i class="fas fa-tree"></i></div>
+        <div class="news-body">
+          <div class="news-date"><i class="far fa-calendar-alt" style="margin-right:4px"></i> June 1, 2026</div>
+          <h3>KECA Plants 2,000 Trees for World Environment Day</h3>
+          <p>In partnership with local schools and community groups, KECA planted 2,000 indigenous trees across 4 wards to mark World Environment Day 2026. Volunteers from all ages participated.</p>
+        </div>
+      </div>
+      <div class="news-card reveal">
+        <div class="news-img"><i class="fas fa-seedling"></i></div>
+        <div class="news-body">
+          <div class="news-date"><i class="far fa-calendar-alt" style="margin-right:4px"></i> May 15, 2026</div>
+          <h3>Bamboo Training Workshop Draws 50 Farmers</h3>
+          <p>KECA hosted a 3-day bamboo cultivation and processing workshop attended by 50 smallholder farmers from 6 wards. Participants learned nursery management, planting techniques, and craft production.</p>
+        </div>
+      </div>
+      <div class="news-card reveal">
+        <div class="news-img"><i class="fas fa-tint"></i></div>
+        <div class="news-body">
+          <div class="news-date"><i class="far fa-calendar-alt" style="margin-right:4px"></i> April 8, 2026</div>
+          <h3>New Water Point Serves 300 Households</h3>
+          <p>A new community-managed water point was inaugurated in Msanga village, providing clean water to over 300 households. The project was implemented with support from local government partners.</p>
+        </div>
+      </div>
+      <div class="news-card reveal">
+        <div class="news-img"><i class="fas fa-users"></i></div>
+        <div class="news-body">
+          <div class="news-date"><i class="far fa-calendar-alt" style="margin-right:4px"></i> March 22, 2026</div>
+          <h3>Youth Environmental Summit a Success</h3>
+          <p>Over 200 young people gathered for KECA's first Youth Environmental Summit, featuring workshops on climate action, green entrepreneurship, and leadership skills for environmental advocacy.</p>
+        </div>
+      </div>
+      <div class="news-card reveal">
+        <div class="news-img"><i class="fas fa-leaf"></i></div>
+        <div class="news-body">
+          <div class="news-date"><i class="far fa-calendar-alt" style="margin-right:4px"></i> February 10, 2026</div>
+          <h3>Beekeeping Network Expands to 120 Hives</h3>
+          <p>KECA's Coast Region Beekeeping Network reached a milestone of 120 active beehives, supporting 80 beekeepers across 8 wards. Honey production is projected to exceed 3 tons this year.</p>
+        </div>
+      </div>
+      <div class="news-card reveal">
+        <div class="news-img"><i class="fas fa-recycle"></i></div>
+        <div class="news-body">
+          <div class="news-date"><i class="far fa-calendar-alt" style="margin-right:4px"></i> January 5, 2026</div>
+          <h3>Community Recycling Program Launched</h3>
+          <p>A new community-based recycling program was launched in Kibaha town, with 5 collection points and a composting demonstration site. The program aims to divert 10 tons of waste in its first year.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE: GALLERY -->
+<div class="page" id="page-gallery">
+  <div class="page-hero">
+    <h1>Gallery</h1>
+    <p>Snapshots of KECA's work — tree planting, training, community events, and the beautiful landscapes we protect.</p>
+  </div>
+
+  <section class="section">
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item reveal" onclick="openImg('the owner of Keca.or.tz.jpg','Tree planting session with community volunteers')">
+        <img src="the owner of Keca.or.tz.jpg" alt="Tree Planting"><span class="gallery-label">Tree Planting</span>
+      </div>
+      <div class="gallery-item reveal" onclick="openImg('forest bamboo.png','Bamboo nursery and forest demonstration plot')">
+        <img src="forest bamboo.png" alt="Bamboo Nursery"><span class="gallery-label">Bamboo Nursery</span>
+      </div>
+      <div class="gallery-item reveal" onclick="openImg('bee hives image.jpg','Beekeeping training and hive management')">
+        <img src="bee hives image.jpg" alt="Beekeeping"><span class="gallery-label">Beekeeping</span>
+      </div>
+      <div class="gallery-item reveal" onclick="openImg('meeting image 1.jpg','Community workshop and environmental education')">
+        <img src="meeting image 1.jpg" alt="Community Workshop"><span class="gallery-label">Community Workshop</span>
+      </div>
+      <div class="gallery-item reveal" onclick="openImg('water.png','Community water project and clean water access')">
+        <img src="water.png" alt="Water Project"><span class="gallery-label">Water Project</span>
+      </div>
+      <div class="gallery-item reveal" onclick="openImg('Team coorporation.jpg','KECA team collaboration and field work')">
+        <img src="Team coorporation.jpg" alt="Team Collaboration"><span class="gallery-label">Team Work</span>
+      </div>
+      <div class="gallery-item reveal" onclick="openImg('our football team.jpg','Youth sports and recreation activities')">
+        <img src="our football team.jpg" alt="Youth Sports"><span class="gallery-label">Youth Sports</span>
+      </div>
+      <div class="gallery-item reveal" onclick="openImg('products showing image.jpg','Honey and bamboo products from KECA programmes')">
+        <img src="products showing image.jpg" alt="Products Display"><span class="gallery-label">Products &amp; Honey</span>
+      </div>
+      <div class="gallery-item reveal" onclick="openImg('games association leaders.jpg','Community leaders and association meetings')">
+        <img src="games association leaders.jpg" alt="Community Leaders"><span class="gallery-label">Community Leaders</span>
+      </div>
+      <div class="gallery-item reveal" onclick="openImg('the initiations image.jpg','Community initiation and awareness ceremonies')">
+        <img src="the initiations image.jpg" alt="Community Ceremony"><span class="gallery-label">Community Ceremony</span>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE: GET INVOLVED -->
+<div class="page" id="page-get-involved">
+  <div class="page-hero">
+    <h1>Get Involved</h1>
+    <p>There are many ways to support KECA's mission — whether through volunteering, partnering, or attending our events.</p>
+  </div>
+
+  <section class="section">
+    <div class="section-label reveal">Volunteer</div>
+    <h2 class="section-title reveal">Lend Your Skills &amp; Time</h2>
+    <p class="section-sub reveal">Join our network of volunteers working on the ground in Kibaha. Whether you're local or international, your contribution matters.</p>
+    <div class="cards-grid">
+      <div class="card reveal">
+        <div class="card-icon"><i class="fas fa-hand-holding-heart"></i></div>
+        <div class="card-body"><h3>Field Volunteer</h3><p>Participate in tree planting, nursery work, beekeeping, and community outreach. No experience needed — training provided.</p></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+        <div class="card-body"><h3>Skills-Based Volunteer</h3><p>Share expertise in areas like environmental education, GIS mapping, communications, fundraising, or project management.</p></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon"><i class="fas fa-globe-africa"></i></div>
+        <div class="card-body"><h3>International Volunteer</h3><p>Remote or on-site opportunities for international supporters. Contribute research, capacity building, or cross-cultural exchange.</p></div>
+      </div>
+    </div>
+    <div class="text-center mt-32 reveal">
+      <a class="btn-primary" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fab fa-whatsapp"></i> Sign Up to Volunteer</a>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="section-label reveal">Upcoming Events</div>
+    <h2 class="section-title reveal">Join an Event Near You</h2>
+    <div style="margin-top:20px">
+      <div class="event-row reveal">
+        <div class="event-date-box"><div class="day">28</div><div class="mon">Jun</div></div>
+        <div><h3>Community Tree Planting Day</h3><p>Join us for a mass tree planting at Kwala Hills. Gloves, seedlings, and refreshments provided. Meet at KECA office at 7:00 AM.</p></div>
+      </div>
+      <div class="event-row reveal">
+        <div class="event-date-box"><div class="day">12</div><div class="mon">Jul</div></div>
+        <div><h3>Beekeeping Training Workshop</h3><p>Hands-on training in modern beekeeping techniques, hive management, and honey harvesting. Open to all community members.</p></div>
+      </div>
+      <div class="event-row reveal">
+        <div class="event-date-box"><div class="day">26</div><div class="mon">Jul</div></div>
+        <div><h3>Environmental Clean-Up &amp; Recycling Drive</h3><p>Community clean-up followed by a recycling and composting demonstration. Bring your recyclables!</p></div>
+      </div>
+      <div class="event-row reveal">
+        <div class="event-date-box"><div class="day">15</div><div class="mon">Aug</div></div>
+        <div><h3>Youth Green Skills Bootcamp</h3><p>A 3-day intensive training for youth aged 18-30 on sustainable agriculture, green enterprise, and environmental advocacy.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-label reveal">Partnerships</div>
+    <h2 class="section-title reveal">Partner With Us</h2>
+    <p class="section-sub reveal">We collaborate with local government, NGOs, businesses, and academic institutions to amplify our impact. Let's work together.</p>
+    <div class="highlight-box reveal">
+      <i class="fas fa-handshake" style="margin-right:8px"></i> Interested in partnering? Reach out to discuss how your organization can support or collaborate with KECA's programmes.
+    </div>
+    <div class="text-center reveal">
+      <a class="btn-primary" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fab fa-whatsapp"></i> Discuss Partnership</a>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE: DONATE -->
+<div class="page" id="page-donate">
+  <div class="page-hero">
+    <h1>Support KECA</h1>
+    <p>Your donation directly funds tree planting, beekeeping, youth training, and community conservation projects in the Coast Region.</p>
+  </div>
+
+  <section class="section">
+    <div class="section-label reveal text-center">Make a Difference</div>
+    <h2 class="section-title reveal text-center">Ways to Give</h2>
+    <div class="donate-options">
+      <div class="donate-opt reveal">
+        <div class="icon"><i class="fas fa-tree"></i></div>
+        <h3>Plant Trees</h3>
+        <p>$5 plants 10 trees. $25 supports a community nursery for a month.</p>
+      </div>
+      <div class="donate-opt reveal">
+        <div class="icon"><i class="fas fa-leaf"></i></div>
+        <h3>Support a Beehive</h3>
+        <p>$40 provides a complete beehive and training for a local beekeeper.</p>
+      </div>
+      <div class="donate-opt reveal">
+        <div class="icon"><i class="fas fa-graduation-cap"></i></div>
+        <h3>Sponsor a Youth</h3>
+        <p>$60 covers training materials and certification for one youth in our green skills programme.</p>
+      </div>
+      <div class="donate-opt reveal">
+        <div class="icon"><i class="fas fa-hand-holding-usd"></i></div>
+        <h3>General Donation</h3>
+        <p>Any amount helps. Your contribution supports our core operations and most urgent needs.</p>
+      </div>
+    </div>
+
+    <div class="highlight-box reveal" style="text-align:center;max-width:600px;margin:0 auto">
+      <p style="margin-bottom:12px"><strong>Bank Transfer Details</strong></p>
+      <p style="margin-bottom:4px">Account Name: Kibaha Environmental Conservation Action</p>
+      <p style="margin-bottom:4px">Bank: NMB Bank Plc</p>
+      <p style="margin-bottom:4px">Account: 21210086477</p>
+      <p>Account Name: Kibaha Environmental Conservation Action</p>
+    </div>
+
+    <div class="text-center mt-32 reveal">
+      <p style="color:var(--muted);margin-bottom:16px">Prefer mobile money or have questions? Reach out on WhatsApp.</p>
+      <a class="btn-primary" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fab fa-whatsapp"></i> Donate via WhatsApp</a>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE: CONTACT -->
+<div class="page" id="page-contact">
+  <div class="page-hero">
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you. Reach out to learn more, get involved, or start a conversation.</p>
+  </div>
+
+  <section class="section">
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="section-label">Get in Touch</div>
+        <h2 class="section-title">Our Contact Details</h2>
+        <div class="contact-info-item">
+          <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div><h4>Address</h4><p>Kibaha, Coast Region, Tanzania<br>P.O. Box 123, Kibaha</p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon"><i class="fas fa-phone-alt"></i></div>
+          <div><h4>Phone</h4><p>+255 724 637 233</p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+          <div><h4>Email</h4><p>info@keca.or.tz</p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ci-icon"><i class="fas fa-clock"></i></div>
+          <div><h4>Office Hours</h4><p>Mon - Fri: 8:00 AM - 5:00 PM<br>Saturday: 9:00 AM - 1:00 PM</p></div>
+        </div>
+
+        <div style="margin-top:28px">
+          <h4 style="font-size:.85rem;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-bottom:12px">Follow Us</h4>
+          <div class="social-links">
+            <a class="social-btn" href="https://www.facebook.com/share/18v5cq9FmH/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i> Facebook</a>
+            <a class="social-btn" href="https://www.instagram.com/kecatz/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i> Instagram</a>
+            <a class="social-btn" href="#" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i> YouTube</a>
+            <a class="social-btn" href="https://wa.me/255724637233" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal">
+        <div class="whatsapp-cta">
+          <div class="wa-icon"><i class="fab fa-whatsapp"></i></div>
+          <h3>Chat With Us on WhatsApp</h3>
+          <p>Prefer instant messaging? Our team is available on WhatsApp during office hours. Send us a message and we'll respond promptly.</p>
+          <a class="btn-whatsapp" href="https://wa.me/255724637233" target="_blank" rel="noopener">
+            <i class="fab fa-whatsapp"></i> Message Us Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE: TRANSPARENCY -->
+<div class="page" id="page-transparency">
+  <div class="page-hero">
+    <h1>Transparency</h1>
+    <p>We believe in openness and accountability. Here you'll find our reports, financials, policies, and governance documents.</p>
+  </div>
+
+  <section class="section">
+    <div class="section-label reveal">Documents</div>
+    <h2 class="section-title reveal">Reports &amp; Policies</h2>
+    <div class="doc-grid" style="margin-top:20px">
+      <div class="doc-card reveal">
+        <div class="doc-icon"><i class="fas fa-file-pdf"></i></div>
+        <h4>Annual Report 2025</h4>
+        <p>Comprehensive overview of our activities, impact, and finances for the 2025 fiscal year.</p>
+        <button class="dl-btn" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fas fa-download"></i> Request Copy</button>
+      </div>
+      <div class="doc-card reveal">
+        <div class="doc-icon"><i class="fas fa-coins"></i></div>
+        <h4>Financial Statement 2025</h4>
+        <p>Audited financial statements showing income, expenditure, and fund allocation across programmes.</p>
+        <button class="dl-btn" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fas fa-download"></i> Request Copy</button>
+      </div>
+      <div class="doc-card reveal">
+        <div class="doc-icon"><i class="fas fa-file-alt"></i></div>
+        <h4>Constitution &amp; By-Laws</h4>
+        <p>KECA's founding constitution, governance structure, and operational by-laws.</p>
+        <button class="dl-btn" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fas fa-download"></i> Request Copy</button>
+      </div>
+      <div class="doc-card reveal">
+        <div class="doc-icon"><i class="fas fa-shield-alt"></i></div>
+        <h4>Safeguarding Policy</h4>
+        <p>Our commitment to protecting children and vulnerable adults in all our programmes and operations.</p>
+        <button class="dl-btn" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fas fa-download"></i> Request Copy</button>
+      </div>
+      <div class="doc-card reveal">
+        <div class="doc-icon"><i class="fas fa-users"></i></div>
+        <h4>Board of Trustees</h4>
+        <p>Information about our board members, terms of reference, and meeting schedule.</p>
+        <button class="dl-btn" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fas fa-download"></i> Request Copy</button>
+      </div>
+      <div class="doc-card reveal">
+        <div class="doc-icon"><i class="fas fa-file-contract"></i></div>
+        <h4>Donor Privacy Policy</h4>
+        <p>How we protect the personal data and privacy of our supporters and donors.</p>
+        <button class="dl-btn" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fas fa-download"></i> Request Copy</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="section-label reveal">Governance</div>
+    <h2 class="section-title reveal">How We Are Governed</h2>
+    <div class="two-col" style="margin-top:20px">
+      <div class="reveal">
+        <p style="color:var(--muted);margin-bottom:16px">KECA is governed by a Board of Trustees comprising 5 members with diverse expertise in environmental science, community development, finance, and law.</p>
+        <p style="color:var(--muted);margin-bottom:16px">The Board meets quarterly to review programme progress, approve budgets, and provide strategic guidance. Day-to-day operations are led by the Executive Director and a dedicated team of staff and volunteers.</p>
+      </div>
+      <div class="reveal">
+        <div class="highlight-box">
+          <p><strong>Registered with:</strong> Ministry of Community Development, Gender and Children<br>
+          <strong>Registration No:</strong> NGO/0000XXXX<br>
+          <strong>Tax ID:</strong> TIN 123-456-789</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE: CAREERS -->
+<div class="page" id="page-careers">
+  <div class="page-hero">
+    <h1>Careers</h1>
+    <p>Join the KECA team and help us build a sustainable future for the Coast Region. Explore current vacancies and internship opportunities.</p>
+  </div>
+
+  <section class="section">
+    <div class="section-label reveal">Open Positions</div>
+    <h2 class="section-title reveal">Current Vacancies</h2>
+    <div style="margin-top:20px">
+      <div class="job-card reveal">
+        <div>
+          <h3>Field Officer — Tree Planting Programme</h3>
+          <p style="color:var(--muted);font-size:.88rem">Coordinate tree planting activities, manage nurseries, and engage community volunteers across project sites in Kibaha District.</p>
+          <div class="job-meta">
+            <span class="job-tag"><i class="fas fa-map-marker-alt"></i> Kibaha</span>
+            <span class="job-tag"><i class="fas fa-clock"></i> Full-time</span>
+            <span class="job-tag"><i class="fas fa-calendar-alt"></i> Apply by Jul 15</span>
+          </div>
+        </div>
+        <a class="job-apply" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fab fa-whatsapp"></i> Apply</a>
+      </div>
+      <div class="job-card reveal">
+        <div>
+          <h3>Monitoring &amp; Evaluation Officer</h3>
+          <p style="color:var(--muted);font-size:.88rem">Develop and implement M&amp;E frameworks, track programme indicators, and support impact reporting for all KECA projects.</p>
+          <div class="job-meta">
+            <span class="job-tag"><i class="fas fa-map-marker-alt"></i> Kibaha</span>
+            <span class="job-tag"><i class="fas fa-clock"></i> Full-time</span>
+            <span class="job-tag"><i class="fas fa-calendar-alt"></i> Apply by Aug 1</span>
+          </div>
+        </div>
+        <a class="job-apply" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fab fa-whatsapp"></i> Apply</a>
+      </div>
+      <div class="job-card reveal">
+        <div>
+          <h3>Communications &amp; Outreach Assistant</h3>
+          <p style="color:var(--muted);font-size:.88rem">Support social media, newsletter, website content, and community awareness campaigns to amplify KECA's reach and impact.</p>
+          <div class="job-meta">
+            <span class="job-tag"><i class="fas fa-map-marker-alt"></i> Kibaha</span>
+            <span class="job-tag"><i class="fas fa-clock"></i> Part-time</span>
+            <span class="job-tag"><i class="fas fa-calendar-alt"></i> Apply by Jul 20</span>
+          </div>
+        </div>
+        <a class="job-apply" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fab fa-whatsapp"></i> Apply</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="section-label reveal">Internships</div>
+    <h2 class="section-title reveal">Grow With Us</h2>
+    <p class="section-sub reveal">Internship opportunities for students and recent graduates passionate about environmental conservation and community development.</p>
+    <div class="cards-grid">
+      <div class="card reveal">
+        <div class="card-icon"><i class="fas fa-leaf"></i></div>
+        <div class="card-body"><h3>Environmental Science Intern</h3><p>Field-based internship supporting tree planting, biodiversity monitoring, and ecological restoration activities. Ideal for current students in environmental science or related fields.</p></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon"><i class="fas fa-bullhorn"></i></div>
+        <div class="card-body"><h3>Community Outreach Intern</h3><p>Support community engagement, event organization, and awareness campaigns. Develop your skills in grassroots communication and public education.</p></div>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon"><i class="fas fa-chart-bar"></i></div>
+        <div class="card-body"><h3>Data &amp; Research Intern</h3><p>Assist with data collection, analysis, and reporting for M&amp;E activities. Gain hands-on experience in impact assessment and field research.</p></div>
+      </div>
+    </div>
+    <div class="text-center mt-32 reveal">
+      <a class="btn-primary" onclick="window.open('https://wa.me/255724637233','_blank')"><i class="fab fa-whatsapp"></i> Apply for Internship</a>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">
+        <img src="logo.jpg" alt="KECA Logo" class="footer-logo">KECA
+      </div>
+      <p style="font-size:.86rem;line-height:1.7;margin-bottom:14px">Kibaha Environmental Conservation Action is a community-based organization dedicated to environmental conservation, youth empowerment, and sustainable livelihoods in Tanzania's Coast Region.</p>
+      <div class="social-links">
+        <a class="social-btn" href="https://www.facebook.com/share/18v5cq9FmH/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a class="social-btn" href="https://www.instagram.com/kecatz/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a class="social-btn" href="https://wa.me/255724637233" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a onclick="nav('about')">About Us</a></li>
+        <li><a onclick="nav('programmes')">Programmes</a></li>
+        <li><a onclick="nav('projects')">Projects</a></li>
+        <li><a onclick="nav('impact')">Impact</a></li>
+        <li><a onclick="nav('news')">News</a></li>
+        <li><a onclick="nav('gallery')">Gallery</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>More</h4>
+      <ul>
+        <li><a onclick="nav('get-involved')">Get Involved</a></li>
+        <li><a onclick="nav('donate')">Donate</a></li>
+        <li><a onclick="nav('contact')">Contact</a></li>
+        <li><a onclick="nav('transparency')">Transparency</a></li>
+        <li><a onclick="nav('careers')">Careers</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><i class="fas fa-phone-alt" style="margin-right:6px;width:14px"></i> +255 724 637 233</li>
+        <li><i class="fas fa-envelope" style="margin-right:6px;width:14px"></i> info@keca.or.tz</li>
+        <li><i class="fas fa-map-marker-alt" style="margin-right:6px;width:14px"></i> Kibaha, Tanzania</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 KECA — Kibaha Environmental Conservation Action. All rights reserved.</span>
+    <span>Designed by GPKTechLab</span>
+  </div>
+</footer>
+
+<script>
+function nav(page){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
+  var el=document.getElementById('page-'+page);
+  if(el)el.classList.add('active');
+  var link=document.querySelector('.nav-links a[data-page="'+page+'"]');
+  if(link)link.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+  toggleMobile(true);
+}
+function showPage(p){nav(p)}
+function toggleMobile(force){
+  var h=document.getElementById('ham');
+  var l=document.getElementById('navLinks');
+  if(force===true){h.classList.remove('open');l.classList.remove('open');return}
+  h.classList.toggle('open');
+  l.classList.toggle('open');
+}
+document.addEventListener('click',function(e){
+  if(!e.target.closest('#nav')&&!e.target.closest('#ham')){
+    var h=document.getElementById('ham'),l=document.getElementById('navLinks');
+    h.classList.remove('open');l.classList.remove('open');
+  }
+});
+document.querySelectorAll('.tab-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var parent=this.closest('.section')||this.parentElement;
+    parent.querySelectorAll('.tab-btn').forEach(function(b){b.classList.remove('active')});
+    parent.querySelectorAll('.tab-content').forEach(function(c){c.classList.remove('active')});
+    this.classList.add('active');
+    var target=document.getElementById(this.getAttribute('data-tab'));
+    if(target)target.classList.add('active');
+  });
+});
+document.querySelectorAll('.accordion-header').forEach(function(hdr){
+  hdr.addEventListener('click',function(){
+    this.classList.toggle('open');
+    this.nextElementSibling.classList.toggle('open');
+  });
+});
+
+function openLightbox(type,label){
+  var icons={
+    tree:'<i class="fas fa-tree" style="font-size:5rem;color:#52B788"></i>',
+    bamboo:'<i class="fas fa-seedling" style="font-size:5rem;color:#52B788"></i>',
+    bee:'<i class="fas fa-leaf" style="font-size:5rem;color:#52B788"></i>',
+    youth:'<i class="fas fa-users" style="font-size:5rem;color:#D4A853"></i>',
+    water:'<i class="fas fa-tint" style="font-size:5rem;color:#52B788"></i>',
+    mangrove:'<i class="fas fa-water" style="font-size:5rem;color:#52B788"></i>',
+    nursery:'<i class="fas fa-seedling" style="font-size:5rem;color:#52B788"></i>',
+    honey:'<i class="fas fa-jar" style="font-size:5rem;color:#D4A853"></i>',
+    waste:'<i class="fas fa-recycle" style="font-size:5rem;color:#52B788"></i>',
+    summit:'<i class="fas fa-microphone" style="font-size:5rem;color:#D4A853"></i>'
+  };
+  document.getElementById('lightbox').classList.add('open');
+  document.getElementById('lbContent').innerHTML=icons[type]||icons.tree;
+  document.getElementById('lbLabel').textContent=label||'';
+}
+function closeLightbox(e){
+  if(e){e.stopPropagation()}
+  document.getElementById('lightbox').classList.remove('open');
+  document.getElementById('lbContent').innerHTML='';
+  document.getElementById('lbLabel').textContent='';
+}
+function openImg(path,label){
+  document.getElementById('lightbox').classList.add('open');
+  document.getElementById('lbContent').innerHTML='<img src="'+path+'" alt="'+label+'">';
+  document.getElementById('lbLabel').textContent=label||'';
+}
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){closeLightbox();}
+});
+
+function handleReveal(){
+  document.querySelectorAll('.reveal').forEach(function(el){
+    var rect=el.getBoundingClientRect();
+    if(rect.top<window.innerHeight-80)el.classList.add('visible');
+  });
+}
+window.addEventListener('scroll',handleReveal);
+window.addEventListener('load',handleReveal);
+
+window.addEventListener('scroll',function(){
+  var btn=document.getElementById('backToTop');
+  if(window.scrollY>400){btn.classList.add('show')}else{btn.classList.remove('show')}
+});
+
+var splashEl=document.getElementById('splash');
+var percentEl=document.getElementById('splashPercent');
+var start=Date.now();
+var duration=10000;
+
+function updateSplash(){
+  var elapsed=Date.now()-start;
+  var pct=Math.min(100,Math.round((elapsed/duration)*100));
+  percentEl.textContent=pct+'%';
+  if(pct<100){requestAnimationFrame(updateSplash)}else{endSplash()}
+}
+
+function endSplash(){
+  splashEl.classList.add('hide');
+  document.body.classList.remove('splash-active');
+  document.body.classList.add('splash-done');
+  setTimeout(function(){handleReveal()},600);
+}
+
+function skipSplash(){
+  if(!splashEl.classList.contains('hide')){
+    splashEl.classList.add('hide');
+    document.body.classList.remove('splash-active');
+    document.body.classList.add('splash-done');
+    setTimeout(function(){handleReveal()},600);
+  }
+}
+
+splashEl.addEventListener('click',skipSplash);
+document.addEventListener('keydown',function(e){
+  if(e.key===' '||e.key==='Enter'){skipSplash()}
+});
+
+requestAnimationFrame(updateSplash);
+nav('home');
+</script>
+</body>
+</html>
